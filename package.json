@@ -1,0 +1,22 @@
+{
+  "name": "misu",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node dist/index.js",
+    "pm2": "pm2 start \"yarn run start\" --name events --cron-restart=\"0 */12 * * *\""
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "glob": "^10.3.10",
+    "mongoose": "^8.4.0",
+    "path-to-regexp": "^6.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "typescript": "^5.4.3"
+  }
+}
